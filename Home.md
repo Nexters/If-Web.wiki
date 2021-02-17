@@ -1,4 +1,4 @@
-# if : 상상 속 여행 기록하기 - 웹 클라이언트
+# if : 상상 속 여행 기록하기
 _NEXTERS 18기 프로젝트_
 
 ![메인 이미지](https://user-images.githubusercontent.com/43198553/108241758-84f76580-718f-11eb-913a-d15f478311e8.png)
